@@ -1,0 +1,8 @@
+
+{
+  "name": "DTF Pro Enhancer",
+  "description": "Professional tool to enhance image quality and remove backgrounds, specifically optimized for Direct to Film (DTF) printing.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
